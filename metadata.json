@@ -1,0 +1,6 @@
+{
+  "name": "Studio Desk",
+  "description": "Client onboarding, payment tracking, and invoicing for a personal branding agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

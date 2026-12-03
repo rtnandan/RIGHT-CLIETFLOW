@@ -1,0 +1,3 @@
+- [ ] Replace the client onboarding form with the requested concise agency intake fields and save them safely.
+- [ ] Preserve the owner-only dashboard, client add/delete controls, invoices, bank details, uploaded QR, PDF, and payment tracking; verify existing flows.
+- [ ] Leave Razorpay inactive until the owner is ready to connect credentials securely.
